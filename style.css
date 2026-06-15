@@ -54,13 +54,13 @@ background-size: 100%, 100%;
   width: 50%;
 }
 
-.festival-tagline {
-  color: #5b5b5b;
-}
 h1, h2, h3 {
   display: flex;
   justify-content: center;
   align-items: center;
   font-family: berlinsans, Arial, Helvetica, sans-serif;
   color: #c3f5c3;
+}
+.festival-tagline {
+  color: #5b5b5b;
 }
